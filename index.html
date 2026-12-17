@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Or Fashion — Mode femme, homme et accessoires</title>
+  <meta name="description" content="Or Fashion : des vêtements et accessoires choisis, coupés pour durer. Projet fictif." />
+  <link rel="icon" href="logo-mark.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="announce">Livraison offerte dès 800 DH d'achat</div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#accueil" aria-label="Or Fashion, retour à l'accueil">
+        <img src="logo-mark.svg" alt="" />
+        <span>Or Fashion</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#collection">Collection</a>
+        <a href="#categories">Catégories</a>
+        <a href="#univers">Notre univers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="cartBtn" aria-label="Ouvrir le panier">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="accueil">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <h2 class="hero__letters" aria-label="Or"><span>O</span><span>r</span></h2>
+        <div class="hero__text">
+          <h1>Des pièces choisies, coupées pour durer</h1>
+          <p>Robes, vestes, costumes et accessoires de la nouvelle collection d'hiver. Des matières nobles, des coupes nettes, une touche d'or.</p>
+          <div class="hero__cta">
+            <a class="btn" href="#collection">Voir la collection</a>
+            <a class="btn btn--ghost" href="#univers">Découvrir la marque</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catégories -->
+    <section class="section" id="categories">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <h2>Trois façons de s'habiller</h2>
+            <p>Choisissez votre univers, nous nous occupons du reste.</p>
+          </div>
+        </div>
+        <div class="categories">
+          <a class="cat" href="#collection" data-go="femme">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1000&q=80" alt="Collection femme" loading="lazy" />
+            <div class="cat__label"><h3>Femme</h3><p>Robes, blazers, manteaux</p></div>
+          </a>
+          <a class="cat" href="#collection" data-go="homme">
+            <img src="https://images.unsplash.com/photo-1507680434567-5739c80be1ac?auto=format&fit=crop&w=800&q=80" alt="Collection homme" loading="lazy" />
+            <div class="cat__label"><h3>Homme</h3><p>Costumes, chemises, cuir</p></div>
+          </a>
+          <a class="cat" href="#collection" data-go="accessoires">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="Accessoires" loading="lazy" />
+            <div class="cat__label"><h3>Accessoires</h3><p>Sacs, montres, lunettes</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection -->
+    <section class="section section--stone" id="collection">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <h2>La collection</h2>
+            <p>Prix en dirhams, taxes comprises.</p>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filtrer par catégorie">
+            <button class="filter" data-filter="tout" aria-pressed="true">Tout</button>
+            <button class="filter" data-filter="femme" aria-pressed="false">Femme</button>
+            <button class="filter" data-filter="homme" aria-pressed="false">Homme</button>
+            <button class="filter" data-filter="accessoires" aria-pressed="false">Accessoires</button>
+          </div>
+        </div>
+        <div class="products" id="products" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Univers -->
+    <section class="section" id="univers">
+      <div class="wrap story">
+        <div class="story__img">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80" alt="Boutique Or Fashion" loading="lazy" />
+        </div>
+        <div>
+          <h2>Pourquoi « Or » ?</h2>
+          <p>Parce que l'or ne se démode pas. Chez Or Fashion, chaque vêtement est pensé pour rester dans votre garde-robe des années : tissus solides, coutures nettes, coupes simples.</p>
+          <p>Nous travaillons avec de petits ateliers et sortons peu de pièces à la fois, pour que chacune compte.</p>
+          <a class="btn btn--dark" href="#collection">Voir les nouveautés</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avantages -->
+    <section class="section section--stone">
+      <div class="wrap perks">
+        <div class="perk">
+          <h3>Livraison rapide</h3>
+          <p>Expédition sous 48 h partout au Maroc, offerte dès 800 DH.</p>
+        </div>
+        <div class="perk">
+          <h3>Retour sous 30 jours</h3>
+          <p>La taille ne va pas ? Échangez ou remboursez-vous, sans justificatif.</p>
+        </div>
+        <div class="perk">
+          <h3>Paiement à la livraison</h3>
+          <p>Vous payez en main propre, quand vous recevez votre commande.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter" id="contact">
+      <div class="wrap newsletter__inner">
+        <div>
+          <h2>Recevez 10 % sur votre première commande</h2>
+          <p>Laissez votre e-mail, nous vous écrivons à chaque nouvelle collection.</p>
+        </div>
+        <form id="newsletterForm" novalidate>
+          <label class="sr-only" for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+          <button class="btn" type="submit">Je m'inscris</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="logo.svg" alt="Or Fashion" />
+          <p>Mode femme, homme et accessoires. Projet fictif créé pour un exercice de développement web.</p>
+        </div>
+        <div>
+          <h4>Boutique</h4>
+          <ul>
+            <li><a href="#collection" data-go="femme">Femme</a></li>
+            <li><a href="#collection" data-go="homme">Homme</a></li>
+            <li><a href="#collection" data-go="accessoires">Accessoires</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Aide</h4>
+          <ul>
+            <li><a href="#contact">Livraison</a></li>
+            <li><a href="#contact">Retours</a></li>
+            <li><a href="#contact">Guide des tailles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>contact@orfashion.example</li>
+            <li>+212 5 00 00 00 00</li>
+            <li>Casablanca, Maroc</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Or Fashion. Tous droits réservés.</span>
+        <span>Site fictif : les produits et les prix sont imaginaires.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Panier -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Panier" aria-hidden="true">
+    <div class="drawer__head">
+      <h2>Votre panier</h2>
+      <button class="icon-btn" id="closeCart" aria-label="Fermer le panier">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body" id="cartBody"></div>
+    <div class="drawer__foot" id="cartFoot">
+      <div class="total"><span>Total</span><span id="cartTotal">0 DH</span></div>
+      <button class="btn btn--dark" id="checkoutBtn">Passer la commande</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
